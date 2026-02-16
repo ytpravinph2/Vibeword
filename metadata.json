@@ -1,0 +1,7 @@
+{
+  "name": "VibeCode AI",
+  "description": "A next-gen, gamified AI code editor with ambient music, flow-state tracking, and deep Gemini integration for a high-performance developer experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
